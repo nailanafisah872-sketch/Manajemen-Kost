@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="daftar_kamar">
+        <item>-Pilih No Kamar-</item>
+        <item>K-101</item>
+        <item>K-102</item>
+        <item>K-103</item>
+        <item>K-104</item>
+        <item>K-105</item>
+    </string-array>
+</resources>

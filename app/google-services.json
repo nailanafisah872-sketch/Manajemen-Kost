@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450583098598",
+    "project_id": "manajemenkost-7deb4",
+    "storage_bucket": "manajemenkost-7deb4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450583098598:android:4f8264b0d4c8fd48e1b727",
+        "android_client_info": {
+          "package_name": "com.example.manajemenkost"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApA6iq6aiwqcrI3_ZqzBUUJf4rgx1-FZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
